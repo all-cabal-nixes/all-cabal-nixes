@@ -6,6 +6,8 @@ mkDerivation {
   pname = "nonempty-containers";
   version = "0.3.0.0";
   sha256 = "86119b557b920fffca8ce6d9c1e02003e5a1687ac5b67130b58aa814ee0f7109";
+  revision = "1";
+  editedCabalFile = "074xm3gvv6lhmqd8vc39y45n7yfzv12bx0iakpn59zcg0hrpi2ax";
   libraryHaskellDepends = [
     base comonad containers deepseq semigroupoids these
   ];

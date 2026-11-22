@@ -6,6 +6,8 @@ mkDerivation {
   pname = "nonempty-containers";
   version = "0.3.4.1";
   sha256 = "03d5038a3137a8d58fd934e76c00f3a563138601497068cce02947fb8003f632";
+  revision = "1";
+  editedCabalFile = "1rjr970i4s1j3l2g1n9z4c1kwic7l9b1wyk9k6w7gdhksj88fj13";
   libraryHaskellDepends = [
     aeson base comonad containers deepseq nonempty-vector semigroupoids
     these vector
