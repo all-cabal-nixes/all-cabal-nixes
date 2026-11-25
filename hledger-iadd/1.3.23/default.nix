@@ -8,6 +8,8 @@ mkDerivation {
   pname = "hledger-iadd";
   version = "1.3.23";
   sha256 = "b6e629e18d4c31f16017d1d566dcceaeb65628f7223bbb0c19a7bd1c5a51c8d2";
+  revision = "1";
+  editedCabalFile = "0s58n40yzqmw95a4b8labv0s99hsqy1l6labj5s7wb0kqh0cwfa4";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
