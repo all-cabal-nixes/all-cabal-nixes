@@ -7,6 +7,8 @@ mkDerivation {
   pname = "gemini-exports";
   version = "0.1.0.3";
   sha256 = "2f00769151e98d1eb8b2e324dc3569f209e0d048b478d26cedb49732c681e7e9";
+  revision = "1";
+  editedCabalFile = "0xa9cwzrhdckdw45zwn0bcl3h45qxhi7w1xrg6bn440nz67f61vi";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

@@ -9,6 +9,8 @@ mkDerivation {
   pname = "quic";
   version = "0.3.25";
   sha256 = "7296a3ee540d35609172bae0b70bc659a0f5afbcef412f8e3a5978e563ca03ff";
+  revision = "1";
+  editedCabalFile = "0mf4gngjpxq578g0vxz1qqrrd1ds2x5fcij07j7lvgfdbd0d3mhy";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
