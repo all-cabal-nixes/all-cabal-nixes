@@ -9,11 +9,11 @@
 , optparse-simple, ormolu, parser-combinators, prettyprinter
 , process, process-extras, QuickCheck, random, regex-applicative
 , regex-tdfa, row-types, safe-exceptions, semigroupoids, shake
-, shake-bench, sqlite-simple, stan, stm, stm-containers, syb, tasty
+, shake-bench, sqlite-simple, stm, stm-containers, syb, tasty
 , tasty-expected-failure, tasty-hunit, tasty-quickcheck
 , tasty-rerun, template-haskell, text, text-rope, time
-, transformers, trial, unix, unliftio, unliftio-core
-, unordered-containers, vector, yaml
+, transformers, unix, unliftio, unliftio-core, unordered-containers
+, vector, yaml
 }:
 mkDerivation {
   pname = "haskell-language-server";
@@ -29,9 +29,9 @@ mkDerivation {
     hls-test-utils lens lsp lsp-test lsp-types megaparsec mod mtl
     optparse-applicative optparse-simple ormolu parser-combinators
     prettyprinter process process-extras regex-applicative regex-tdfa
-    row-types safe-exceptions semigroupoids shake sqlite-simple stan
-    stm stm-containers syb template-haskell text text-rope time
-    transformers trial unliftio unordered-containers vector yaml
+    row-types safe-exceptions semigroupoids shake sqlite-simple stm
+    stm-containers syb template-haskell text text-rope time
+    transformers unliftio unordered-containers vector yaml
   ];
   executableHaskellDepends = [
     aeson base bytestring containers data-default directory extra

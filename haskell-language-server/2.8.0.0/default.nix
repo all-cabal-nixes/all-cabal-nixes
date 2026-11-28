@@ -11,11 +11,11 @@
 , prettyprinter, process, process-extras, QuickCheck, random
 , refact, regex-applicative, regex-tdfa, retrie, row-types
 , safe-exceptions, semigroupoids, shake, shake-bench, sqlite-simple
-, stan, stm, stm-containers, stylish-haskell, syb, tasty
+, stm, stm-containers, stylish-haskell, syb, tasty
 , tasty-expected-failure, tasty-hunit, tasty-quickcheck
 , tasty-rerun, template-haskell, temporary, text, text-rope, time
-, transformers, trial, unix, unliftio, unliftio-core
-, unordered-containers, vector, yaml
+, transformers, unix, unliftio, unliftio-core, unordered-containers
+, vector, yaml
 }:
 mkDerivation {
   pname = "haskell-language-server";
@@ -32,10 +32,9 @@ mkDerivation {
     lens lsp lsp-types megaparsec mod mtl optparse-applicative
     optparse-simple ormolu parser-combinators prettyprinter process
     process-extras refact regex-applicative regex-tdfa retrie row-types
-    safe-exceptions semigroupoids sqlite-simple stan stm stm-containers
+    safe-exceptions semigroupoids sqlite-simple stm stm-containers
     stylish-haskell syb template-haskell temporary text text-rope time
-    transformers trial unliftio unliftio-core unordered-containers
-    vector
+    transformers unliftio unliftio-core unordered-containers vector
   ];
   executableHaskellDepends = [
     base containers data-default directory extra filepath ghcide

@@ -11,11 +11,11 @@
 , hls-ormolu-plugin, hls-overloaded-record-dot-plugin
 , hls-plugin-api, hls-pragmas-plugin
 , hls-qualify-imported-names-plugin, hls-semantic-tokens-plugin
-, hls-stan-plugin, hls-test-utils, lens, lens-aeson, lib, lsp
-, lsp-test, lsp-types, mtl, optparse-applicative, optparse-simple
-, prettyprinter, process, regex-tdfa, row-types, safe-exceptions
-, sqlite-simple, stm, temporary, text, transformers, unix
-, unliftio-core, unordered-containers
+, hls-test-utils, lens, lens-aeson, lib, lsp, lsp-test, lsp-types
+, mtl, optparse-applicative, optparse-simple, prettyprinter
+, process, regex-tdfa, row-types, safe-exceptions, sqlite-simple
+, stm, temporary, text, transformers, unix, unliftio-core
+, unordered-containers
 }:
 mkDerivation {
   pname = "haskell-language-server";
@@ -34,9 +34,9 @@ mkDerivation {
     hls-fourmolu-plugin hls-graph hls-module-name-plugin
     hls-ormolu-plugin hls-overloaded-record-dot-plugin hls-plugin-api
     hls-pragmas-plugin hls-qualify-imported-names-plugin
-    hls-semantic-tokens-plugin hls-stan-plugin lsp optparse-applicative
-    optparse-simple prettyprinter process safe-exceptions sqlite-simple
-    text unordered-containers
+    hls-semantic-tokens-plugin lsp optparse-applicative optparse-simple
+    prettyprinter process safe-exceptions sqlite-simple text
+    unordered-containers
   ];
   executableHaskellDepends = [
     aeson async base base16-bytestring binary bytestring containers

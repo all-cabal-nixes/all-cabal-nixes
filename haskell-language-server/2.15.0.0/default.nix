@@ -1,18 +1,19 @@
-{ mkDerivation, aeson, aeson-pretty, array, async, base, binary
-, bytestring, Cabal, cabal-add, Cabal-syntax, containers
-, data-default, deepseq, Diff, directory, dlist, enummapset
-, exceptions, extra, filepath, foldl, fourmolu, fuzzy, ghc
-, ghc-boot, ghc-boot-th, ghc-exactprint, ghcide, githash, hashable
-, hie-bios, hiedb, hls-graph, hls-plugin-api, hls-test-utils
-, implicit-hie, lens, lens-aeson, lib, list-t, lsp, lsp-test
-, lsp-types, megaparsec, mod, mtl, network-uri
-, optparse-applicative, optparse-simple, ormolu, parser-combinators
-, pretty, prettyprinter, process, process-extras, QuickCheck
-, random, regex-tdfa, row-types, safe-exceptions, semigroupoids
-, shake, shake-bench, sqlite-simple, stan, stm, stm-containers
+{ mkDerivation, aeson, aeson-pretty, apply-refact, array, async
+, base, binary, bytestring, Cabal, cabal-add, Cabal-syntax
+, containers, data-default, deepseq, Diff, directory, dlist
+, enummapset, exceptions, extra, filepath, foldl, fourmolu, fuzzy
+, ghc, ghc-boot, ghc-boot-th, ghc-exactprint, ghc-lib-parser
+, ghc-lib-parser-ex, ghcide, githash, hashable, hie-bios, hiedb
+, hlint, hls-graph, hls-plugin-api, hls-test-utils, implicit-hie
+, lens, lens-aeson, lib, list-t, lsp, lsp-test, lsp-types
+, megaparsec, mod, mtl, network-uri, optparse-applicative
+, optparse-simple, ormolu, parser-combinators, pretty
+, prettyprinter, process, process-extras, QuickCheck, random
+, refact, regex-tdfa, row-types, safe-exceptions, semigroupoids
+, shake, shake-bench, sqlite-simple, stm, stm-containers
 , stylish-haskell, syb, table-layout, tasty, tasty-expected-failure
 , tasty-hunit, tasty-quickcheck, tasty-rerun, template-haskell
-, text, text-rope, time, transformers, trial, unix, unliftio
+, temporary, text, text-rope, time, transformers, unix, unliftio
 , unliftio-core, unordered-containers, vector, yaml
 }:
 mkDerivation {
@@ -24,18 +25,18 @@ mkDerivation {
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
-    aeson aeson-pretty array async base binary bytestring Cabal
-    cabal-add Cabal-syntax containers data-default deepseq Diff
+    aeson aeson-pretty apply-refact array async base binary bytestring
+    Cabal cabal-add Cabal-syntax containers data-default deepseq Diff
     directory dlist exceptions extra filepath foldl fourmolu fuzzy ghc
-    ghc-boot ghc-boot-th ghc-exactprint ghcide githash hashable
-    hie-bios hiedb hls-graph hls-plugin-api hls-test-utils lens lsp
-    lsp-test lsp-types megaparsec mod mtl optparse-applicative
-    optparse-simple ormolu parser-combinators pretty prettyprinter
-    process process-extras regex-tdfa row-types safe-exceptions
-    semigroupoids shake sqlite-simple stan stm stm-containers
-    stylish-haskell syb table-layout template-haskell text text-rope
-    time transformers trial unliftio unliftio-core unordered-containers
-    vector yaml
+    ghc-boot ghc-boot-th ghc-exactprint ghc-lib-parser
+    ghc-lib-parser-ex ghcide githash hashable hie-bios hiedb hlint
+    hls-graph hls-plugin-api hls-test-utils lens lsp lsp-test lsp-types
+    megaparsec mod mtl optparse-applicative optparse-simple ormolu
+    parser-combinators pretty prettyprinter process process-extras
+    refact regex-tdfa row-types safe-exceptions semigroupoids shake
+    sqlite-simple stm stm-containers stylish-haskell syb table-layout
+    template-haskell temporary text text-rope time transformers
+    unliftio unliftio-core unordered-containers vector yaml
   ];
   executableHaskellDepends = [
     aeson base bytestring containers data-default directory extra

@@ -7,8 +7,7 @@ mkDerivation {
   version = "0.7.10";
   sha256 = "7b134742ce0f1042f27e735626a115e1a0095b788190e59056c0e7471b3e0413";
   libraryHaskellDepends = [
-    base containers ghc ghc-bignum ghc-tcplugins-extra template-haskell
-    transformers
+    base containers ghc ghc-bignum ghc-tcplugins-extra transformers
   ];
   testHaskellDepends = [
     base ghc-prim tasty tasty-hunit template-haskell

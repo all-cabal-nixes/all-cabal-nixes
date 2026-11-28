@@ -1,4 +1,4 @@
-{ mkDerivation, base, doctest, ghc-bignum, hspec, hspec-core
+{ mkDerivation, base, ghc-bignum, hspec, hspec-core
 , integer-logarithms, lib, QuickCheck, random, tasty-bench
 }:
 mkDerivation {
@@ -7,7 +7,7 @@ mkDerivation {
   sha256 = "eb228b42afe65b2a8438be73b27b7431c2a190aca4effd645f44a6e147ff99aa";
   libraryHaskellDepends = [ base ghc-bignum integer-logarithms ];
   testHaskellDepends = [
-    base doctest hspec hspec-core integer-logarithms QuickCheck random
+    base hspec hspec-core integer-logarithms QuickCheck random
   ];
   benchmarkHaskellDepends = [ base tasty-bench ];
   homepage = "https://github.com/minoki/haskell-floating-point#readme";

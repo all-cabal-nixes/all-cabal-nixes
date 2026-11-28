@@ -7,7 +7,9 @@ mkDerivation {
   editedCabalFile = "0iqip860a6gzkiypagxq2sqfi54brybrblmzi4cvd0s1sc0bd5d7";
   isLibrary = true;
   isExecutable = true;
-  libraryHaskellDepends = [ base constraints template-haskell ];
+  libraryHaskellDepends = [
+    aeson base constraints template-haskell
+  ];
   executableHaskellDepends = [ aeson base constraints ];
   homepage = "https://github.com/obsidiansystems/constraints-extras";
   description = "Utility package for constraints";

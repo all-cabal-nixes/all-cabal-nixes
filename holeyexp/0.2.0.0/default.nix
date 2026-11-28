@@ -5,6 +5,7 @@ mkDerivation {
   pname = "holeyexp";
   version = "0.2.0.0";
   sha256 = "cbb50ce67ad78e174456e12ff058b23862943d993a9b5e02c32fe53651a17571";
+  libraryHaskellDepends = [ base containers extra megaparsec text ];
   testHaskellDepends = [
     base containers extra hspec megaparsec QuickCheck
     quickcheck-instances text
