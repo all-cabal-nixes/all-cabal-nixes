@@ -6,8 +6,8 @@ mkDerivation {
   pname = "bhoogle";
   version = "0.1.4.4";
   sha256 = "aa7b4ef4c1e6d008307a7ef2bd12768a6a85ad64d4e585b309f246fb248029fc";
-  revision = "12";
-  editedCabalFile = "0b7y3j2kipjvbw6f26464s3v5w4505cmpb6srcx15nd1zx3m8dpz";
+  revision = "13";
+  editedCabalFile = "0fpa3sgxc9y7i1cq49i8ji2x1ay4lf0bqjchp2rh6nzhvgq1xcvx";
   isLibrary = false;
   isExecutable = true;
   executableHaskellDepends = [

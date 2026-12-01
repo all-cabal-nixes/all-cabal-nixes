@@ -11,6 +11,8 @@ mkDerivation {
   pname = "liquid-fixpoint";
   version = "0.9.6.3.2";
   sha256 = "5618bf53fc0e1e85bf2bdfce9430210089fcb48fc07301efe290ee3e3c18ceaa";
+  revision = "1";
+  editedCabalFile = "19swq7a14lq6cskynwpaixc3yqvm7d2hhxzw0d3k2my4agsmg35y";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

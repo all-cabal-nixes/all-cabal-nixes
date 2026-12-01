@@ -7,6 +7,8 @@ mkDerivation {
   pname = "monoidal-functors";
   version = "0.3.0.0";
   sha256 = "e2e51cd6bb32ce017de5ff5f59a1462732e0fd338b4c663646f3182ddc43f8c4";
+  revision = "1";
+  editedCabalFile = "03xjmmwqgahkf29a6m5s20ypv2x1x4wnglkvy4y1982hb9dvq2fw";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
