@@ -10,6 +10,8 @@ mkDerivation {
   pname = "haskoin-core";
   version = "3.0.1";
   sha256 = "76324bf1b5de21da51da53a85fa04c5a7b7eb66fefda5685df8150fd93414a09";
+  revision = "1";
+  editedCabalFile = "0c02pwrbyrc3j8hk9dqkc1b6jqylzml4j4ss1jkn8xjx16yycwqa";
   libraryHaskellDepends = [
     aeson array base base16 base64 binary bytes bytestring cereal
     conduit containers crypton data-default deepseq entropy hashable

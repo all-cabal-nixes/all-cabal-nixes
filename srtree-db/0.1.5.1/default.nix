@@ -7,6 +7,8 @@ mkDerivation {
   pname = "srtree-db";
   version = "0.1.5.1";
   sha256 = "18bc71bae70f53c7a90ecb70069eb86178263f69c64db46ccb62ae742b1a1550";
+  revision = "1";
+  editedCabalFile = "0cdcxak413x278489pbkazvgk4fpgzmriywvyca7h2pi4l0q8d23";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

@@ -7,6 +7,8 @@ mkDerivation {
   pname = "mcp-server";
   version = "0.3.0.2";
   sha256 = "cf7e995cc5b272adb0ed015c262d91a5b39410d99ec399e22a36ee330b89497f";
+  revision = "1";
+  editedCabalFile = "0b574nssd4x85bln5h2qzsi31xh2gwijiazg2r6nwc3jlghjzwaz";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
