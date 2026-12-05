@@ -6,16 +6,16 @@ failed when running cabal2nix on ../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pa
 $ nix-prefetch-url --unpack file:///home/runner/work/all-cabal-nixes/all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal
 error: failed to open archive: Unrecognized archive format
 $ nix-prefetch-url ../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 280 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 689 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1000 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2440 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 277 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 559 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1238 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2112 ms
 error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6)
 $ nix-prefetch-url --unpack ../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 322 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 573 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1327 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2808 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 266 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 693 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1346 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2412 ms
 error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.0.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6)
 ** need a revision for VCS when the hash is given. skipping.
 ** need a revision for VCS when the hash is given. skipping.
@@ -30,16 +30,16 @@ failed when running cabal2nix on ../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pa
 $ nix-prefetch-url --unpack file:///home/runner/work/all-cabal-nixes/all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal
 error: failed to open archive: Unrecognized archive format
 $ nix-prefetch-url ../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 288 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 666 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1110 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2291 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 341 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 685 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1163 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2041 ms
 error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6)
 $ nix-prefetch-url --unpack ../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 264 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 637 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1361 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2682 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 309 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 622 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1137 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2304 ms
 error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.0.0/pandoc-md-slides.cabal': Couldn't resolve host name (6)
 ** need a revision for VCS when the hash is given. skipping.
 ** need a revision for VCS when the hash is given. skipping.
@@ -54,16 +54,16 @@ failed when running cabal2nix on ../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pa
 $ nix-prefetch-url --unpack file:///home/runner/work/all-cabal-nixes/all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal
 error: failed to open archive: Unrecognized archive format
 $ nix-prefetch-url ../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 294 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 520 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1304 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2463 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 272 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 657 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1287 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2509 ms
 error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6)
 $ nix-prefetch-url --unpack ../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 286 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 570 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1210 ms
-warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2275 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 285 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 610 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 1117 ms
+warning: error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6); retrying in 2257 ms
 error: unable to download '../all-cabal-hashes/pandoc-md-slides/1.1.1.0/pandoc-md-slides.cabal': Couldn't resolve host name (6)
 ** need a revision for VCS when the hash is given. skipping.
 ** need a revision for VCS when the hash is given. skipping.
@@ -78,16 +78,16 @@ failed when running cabal2nix on ../all-cabal-hashes/swiss-army-knife/1.1.0.2/sw
 $ nix-prefetch-url --unpack file:///home/runner/work/all-cabal-nixes/all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal
 error: failed to open archive: Unrecognized archive format
 $ nix-prefetch-url ../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 266 ms
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 650 ms
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 1173 ms
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 2284 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 331 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 507 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 1191 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 2612 ms
 error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6)
 $ nix-prefetch-url --unpack ../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 281 ms
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 665 ms
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 1366 ms
-warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 2217 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 273 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 572 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 1038 ms
+warning: error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6); retrying in 2301 ms
 error: unable to download '../all-cabal-hashes/swiss-army-knife/1.1.0.2/swiss-army-knife.cabal': Couldn't resolve host name (6)
 ** need a revision for VCS when the hash is given. skipping.
 ** need a revision for VCS when the hash is given. skipping.

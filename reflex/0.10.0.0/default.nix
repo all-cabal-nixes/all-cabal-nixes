@@ -13,6 +13,8 @@ mkDerivation {
   pname = "reflex";
   version = "0.10.0.0";
   sha256 = "9c437170b316da9ce73729350c050ebcf621cf8cb1b5a60008c14d8aca4639d1";
+  revision = "1";
+  editedCabalFile = "0fdqmqilhlj7jx66gdrsh8qb88bdspvc28a1drksp9a4fa565dfv";
   libraryHaskellDepends = [
     base commutative-semigroups constraints containers data-default
     dependent-map dependent-sum exception-transformers exceptions
