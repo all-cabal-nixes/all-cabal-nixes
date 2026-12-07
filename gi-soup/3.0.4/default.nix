@@ -3,8 +3,8 @@ mkDerivation {
   pname = "gi-soup";
   version = "3.0.4";
   sha256 = "b64310d0c0854db3cf41ff1413d54415ac031b050c5a8155543f5b4d7d98037f";
-  revision = "1";
-  editedCabalFile = "10f2ys38f47kdl8df3ixj7hyc1rpygm07aylvl0bv3jkf6bgazq9";
+  revision = "2";
+  editedCabalFile = "0nrzszwpc6flangn0i54phrllgjj0ckz19vsl7y86xg9qvw86ilf";
   setupHaskellDepends = [ base Cabal gi-soup3 haskell-gi ];
   libraryHaskellDepends = [ base gi-soup3 ];
   doHaddock = false;

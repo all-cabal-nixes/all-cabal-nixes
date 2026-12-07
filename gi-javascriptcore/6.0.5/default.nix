@@ -3,8 +3,8 @@ mkDerivation {
   pname = "gi-javascriptcore";
   version = "6.0.5";
   sha256 = "8fd95b2eba2afa29fc7dad2edcf58cab9c7c68d4c6ade9d507800feedef3830d";
-  revision = "1";
-  editedCabalFile = "059p5h57jhycwv908wg6m1m7201s18kr1k87ngwk4dypll2n878n";
+  revision = "2";
+  editedCabalFile = "0bsm21ihzsrxnif5w8cjd0mvfxmjgsc99bn8ri2d61psya24hn9r";
   setupHaskellDepends = [ base Cabal gi-javascriptcore6 haskell-gi ];
   libraryHaskellDepends = [ base gi-javascriptcore6 ];
   doHaddock = false;

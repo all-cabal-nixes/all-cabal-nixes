@@ -7,6 +7,8 @@ mkDerivation {
   pname = "acme-not-a-joke-wai";
   version = "0.1.0.0";
   sha256 = "0a7af47f64604d4f8b7c7c342935737fc51194dda8da88de21f783e5240bf019";
+  revision = "1";
+  editedCabalFile = "0r8378avxvd6hiwz4kyb90mqc2f2q2qca47wh25bpw3vq468rj1a";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

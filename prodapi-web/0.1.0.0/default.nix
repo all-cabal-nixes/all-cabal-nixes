@@ -8,6 +8,8 @@ mkDerivation {
   pname = "prodapi-web";
   version = "0.1.0.0";
   sha256 = "bb1ecd18f52b45bcaf4e945dae34165de46d45f919868d926e3798c9154cfacd";
+  revision = "1";
+  editedCabalFile = "1qmhhq2qdb4dr4m5p7rdbirvwixp54hgvmp61ghqy62wxp68kmyc";
   libraryHaskellDepends = [
     aeson async base bytestring containers contravariant directory
     http-api-data http-client http-media lucid process-extras

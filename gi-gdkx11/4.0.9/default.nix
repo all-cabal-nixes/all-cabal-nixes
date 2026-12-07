@@ -3,8 +3,8 @@ mkDerivation {
   pname = "gi-gdkx11";
   version = "4.0.9";
   sha256 = "0580ac7f6c7f310e88ea153bdba06e6575b1d4d2764db914a3ed4532be59292f";
-  revision = "1";
-  editedCabalFile = "1jnr4bmc5ly8xqjg8rrsmdv4waasq05rfzg0x44m0sgcfmcqb96r";
+  revision = "2";
+  editedCabalFile = "1272rkqsbk5vk1y0f6gl2y081q7agbldz11h7dknpl596dc98pli";
   setupHaskellDepends = [ base Cabal gi-gdkx114 haskell-gi ];
   libraryHaskellDepends = [ base gi-gdkx114 ];
   doHaddock = false;

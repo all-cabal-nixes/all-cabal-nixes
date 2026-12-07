@@ -6,8 +6,8 @@ mkDerivation {
   pname = "yaya";
   version = "1.0.0.0";
   sha256 = "17a5df84a4bf5a7714bfe7a4b7c712b177e7d5caead8294dca78c6624431d050";
-  revision = "1";
-  editedCabalFile = "0mzkljpdwdz67cvw7xcgj636v0wkja6pkrq5j98zf1ll7nv0nczf";
+  revision = "2";
+  editedCabalFile = "036zjqg1vg8f5s4adml3c74ik9k31d0i2kkdhbnfj0n7hgp6kabf";
   setupHaskellDepends = [ base Cabal cabal-doctest ];
   libraryHaskellDepends = [
     base comonad either free kan-extensions profunctors strict

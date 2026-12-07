@@ -5,8 +5,8 @@ mkDerivation {
   pname = "yaya-hedgehog";
   version = "1.0.0.0";
   sha256 = "f2622d7409b155068e7bc57b8a45deec34b9362b86ae8c7b46cc095ced091022";
-  revision = "1";
-  editedCabalFile = "1l1xkg4zkwrasjx1dx8dhz6bwzwwiym32ywxrqds31j48zdiknp0";
+  revision = "2";
+  editedCabalFile = "168bkf5lpsa5vbsbz749qn543gl3sgv7mhsi01yryd41vkg8lb6j";
   setupHaskellDepends = [ base Cabal cabal-doctest ];
   libraryHaskellDepends = [ base deriving-compat hedgehog yaya ];
   testHaskellDepends = [

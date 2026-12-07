@@ -6,6 +6,8 @@ mkDerivation {
   pname = "mssql-simple";
   version = "0.7.1.0";
   sha256 = "cabf6bba8f996cd780068bda6ff2be4f9b8edeac2cb07066a27b99f0a7a01af0";
+  revision = "1";
+  editedCabalFile = "1z86b9zyk8c6mnj0vjwrll0cyafzpgmzzbsc1hg4zdml6s5y99ha";
   libraryHaskellDepends = [
     base binary bytestring hostname ms-tds mtl network stm
     template-haskell text time tls transformers uuid-types
