@@ -7,6 +7,8 @@ mkDerivation {
   pname = "hledger-stockquotes";
   version = "0.1.3.2";
   sha256 = "3f1ce1d062bb8acfd1e563e9c790fa7b2aa73751c00cc9afaaf485c7911d3ba6";
+  revision = "1";
+  editedCabalFile = "120bysbn03xn96z8bd8q8ygx3ldabzw8m2sy043dqlfhl7k0nz9g";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

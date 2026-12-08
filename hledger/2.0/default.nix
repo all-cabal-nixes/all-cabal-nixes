@@ -11,6 +11,8 @@ mkDerivation {
   pname = "hledger";
   version = "2.0";
   sha256 = "3fa00b74a0449e8fdec2794f06b5016b5b399874b39c3cb183f27414997dbfca";
+  revision = "1";
+  editedCabalFile = "1mfr890rvsp3b7s92qmfqx445wsl0vnn3xvwjgjvq0vcxx5vfl6m";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

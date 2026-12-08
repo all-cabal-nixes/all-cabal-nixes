@@ -9,6 +9,8 @@ mkDerivation {
   pname = "tilia";
   version = "0.2.0.1";
   sha256 = "f958e2bad7945e5761e68bf6a6ede9f6ea874f5e217558d0be0f200cf6624d1e";
+  revision = "1";
+  editedCabalFile = "04ip2hsnkdwq4wr9d18jw88d1aw8h1rp838nqy9f8jj0g16vida4";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
