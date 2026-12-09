@@ -9,6 +9,8 @@ mkDerivation {
   pname = "persistent-mssql";
   version = "0.1.0.0";
   sha256 = "48fe96f368852aaf4e063eb8b950125c5a962817f1a2234333775c6d39558ed9";
+  revision = "2";
+  editedCabalFile = "0mv5daz27vpqk4ag673klsn02cv78hiykfrjpf6w9vsna735k9pm";
   libraryHaskellDepends = [
     base bytestring conduit containers monad-logger ms-tds mssql-simple
     persistent resource-pool resourcet stm text time unliftio-core

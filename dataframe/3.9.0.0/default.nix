@@ -11,6 +11,8 @@ mkDerivation {
   pname = "dataframe";
   version = "3.9.0.0";
   sha256 = "84234d2c065c8f58345e44d1020e434f19795150bc445adbd7829337ad404220";
+  revision = "1";
+  editedCabalFile = "1gljmn1f6yzlgi7jz71985kdyjvbsw71mg9izdnzh9wilic2ny6r";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
