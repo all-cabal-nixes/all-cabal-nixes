@@ -10,6 +10,8 @@ mkDerivation {
   pname = "pandoc-lua-engine";
   version = "0.5.4.3";
   sha256 = "15dd43e1e3fda94a4cdd54cd8b09b7bb3c4398fe2d273f21733b95cdbf996d09";
+  revision = "1";
+  editedCabalFile = "1zc582pr96xa9k9qqrsd87231hkhr1manhf6cj3q2vwdrnaxib0p";
   libraryHaskellDepends = [
     aeson base bytestring citeproc containers crypton data-default
     doclayout doctemplates exceptions hslua hslua-module-doclayout

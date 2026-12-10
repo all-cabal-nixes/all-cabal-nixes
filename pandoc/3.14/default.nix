@@ -19,6 +19,8 @@ mkDerivation {
   pname = "pandoc";
   version = "3.14";
   sha256 = "94804ddd05c67e9ad91740e7c010ba4ed4da96fada0f0b66d668e90cdd8aea38";
+  revision = "1";
+  editedCabalFile = "1p7rzkf27h47hz2nyi4drx1k0pdm12prm8ic79wlr70sjr5mn6qy";
   configureFlags = [ "-f-trypandoc" ];
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [
