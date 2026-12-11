@@ -8,6 +8,8 @@ mkDerivation {
   pname = "mmark";
   version = "0.1.0.0";
   sha256 = "59b98431fc8a2fb4d8d991311c2f409672d8f326fb3cb0ac988ca058ab8696ee";
+  revision = "2";
+  editedCabalFile = "13i387hsjc6pd0gw4rhxsd3hh83rpcifj037v9xdiych5dcr07l2";
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [
     aeson base case-insensitive containers deepseq dlist email-validate

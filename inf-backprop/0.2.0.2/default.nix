@@ -9,8 +9,8 @@ mkDerivation {
   pname = "inf-backprop";
   version = "0.2.0.2";
   sha256 = "cc71526e7b15cf918b9fc04e1446c1e623993016aeeeae957174b44724c95a5b";
-  revision = "2";
-  editedCabalFile = "1rf28d3idic5jj3wdkn9v5fd351xkly8vy6by2f4090nnplm75ka";
+  revision = "3";
+  editedCabalFile = "1i8d01nk1kiyy5ihbvw12l9njhc2zlhp03ll1avdiiar67br0mxj";
   libraryHaskellDepends = [
     base combinatorial comonad composition data-fix deepseq extra
     finite-typelits fixed-vector ghc-prim hashable

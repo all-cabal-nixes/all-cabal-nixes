@@ -7,8 +7,8 @@ mkDerivation {
   pname = "cborg";
   version = "0.2.10.0";
   sha256 = "17fe070c38fc498cab49bcb9d6215b7747d53bedf96502e9bcce9cad73b9c797";
-  revision = "3";
-  editedCabalFile = "1ahqlq51kjc8cf5sybbmrh4rf6vsbkcd67rhxhrr9rc5w6nl9h27";
+  revision = "4";
+  editedCabalFile = "079rv1900p1lx9pyl6c2n24389d4h69za6nwh0fjmhmq1ii5ikyn";
   libraryHaskellDepends = [
     array base bytestring containers deepseq ghc-bignum ghc-prim half
     primitive text

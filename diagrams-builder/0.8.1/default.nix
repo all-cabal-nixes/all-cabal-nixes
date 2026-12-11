@@ -8,6 +8,8 @@ mkDerivation {
   pname = "diagrams-builder";
   version = "0.8.1";
   sha256 = "d98da82abf77ac2824e00b773af77ff92c7e002f6e66ea4821cc6faf04da3ca8";
+  revision = "1";
+  editedCabalFile = "0184qwc04cw2w1k6hgwkhfddy5zy5nxlgkm918mx0v5s1calh7wf";
   configureFlags = [ "-fcairo" "-fps" "-frasterific" "-fsvg" ];
   isLibrary = true;
   isExecutable = true;
