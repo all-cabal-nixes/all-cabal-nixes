@@ -6,8 +6,8 @@ mkDerivation {
   pname = "crypton-connection";
   version = "0.4.6";
   sha256 = "d686b7855817ea8c4bc8def79b78bc24aef725973e82a8afd109d528c9c54034";
-  revision = "4";
-  editedCabalFile = "0hc3zbjp5v80lmmzvyz2nnwp8iddhwqa5vn7wdbclrd367zwjisy";
+  revision = "5";
+  editedCabalFile = "1z06adch1xkwam0kywnammdqiy7mn94nsdcygdwmyxvcakmsr02k";
   libraryHaskellDepends = [
     base bytestring containers crypton-socks crypton-x509-store
     crypton-x509-system data-default network tls
