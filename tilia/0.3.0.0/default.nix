@@ -1,0 +1,38 @@
+{ mkDerivation, aeson, array, base, base16-bytestring, bytestring
+, Cabal-syntax, choice, containers, cryptohash-sha256, deepseq
+, directory, filepath, ghc-lib-parser, hashable, hspec
+, hspec-discover, http-client, lib, lynceus, optparse-applicative
+, process, QuickCheck, req, syb, tar, temporary, text, time
+, transformers, unordered-containers, zlib
+}:
+mkDerivation {
+  pname = "tilia";
+  version = "0.3.0.0";
+  sha256 = "30d67e81fa6ed329d62b2909b5df6773b76a8abe0e291686de7f2c3fc819cdff";
+  isLibrary = true;
+  isExecutable = true;
+  libraryHaskellDepends = [
+    aeson array base base16-bytestring bytestring Cabal-syntax choice
+    containers cryptohash-sha256 deepseq directory filepath
+    ghc-lib-parser hashable http-client process req syb tar text time
+    transformers unordered-containers zlib
+  ];
+  executableHaskellDepends = [
+    base bytestring choice directory optparse-applicative text
+  ];
+  testHaskellDepends = [
+    array base base16-bytestring bytestring Cabal-syntax choice
+    containers cryptohash-sha256 directory filepath ghc-lib-parser
+    hspec http-client QuickCheck req syb tar temporary text time zlib
+  ];
+  testToolDepends = [ hspec-discover ];
+  benchmarkHaskellDepends = [
+    base bytestring choice containers deepseq directory filepath
+    ghc-lib-parser hspec http-client lynceus process req tar temporary
+    text zlib
+  ];
+  homepage = "https://github.com/mrkkrp/tilia";
+  description = "A formatter for Haskell source code";
+  license = lib.meta.getLicenseFromSpdxId "BSD-3-Clause";
+  mainProgram = "tilia";
+}
