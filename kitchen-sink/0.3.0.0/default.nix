@@ -14,6 +14,8 @@ mkDerivation {
   pname = "kitchen-sink";
   version = "0.3.0.0";
   sha256 = "8c266946d9b6e07b6c6d1685378261498df6f25c0d6cd808557166ebf55f0d79";
+  revision = "1";
+  editedCabalFile = "0gbqk6vxdrc7gjmcrsw2hq3xxw1fd2iq2i5xqirrblh5f7sv6dl1";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

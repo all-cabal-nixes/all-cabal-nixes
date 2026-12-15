@@ -6,8 +6,8 @@ mkDerivation {
   pname = "mssql-simple-entra";
   version = "0.1.0.0";
   sha256 = "e79ad8f0d004d23970464268532f50bc6ea1b99a18a44bf48ac306bf1f51844b";
-  revision = "2";
-  editedCabalFile = "0zxy14khbl6k6vnrw4ldc28ib20hhqjr7l5wi9mgqvsb5566d31s";
+  revision = "3";
+  editedCabalFile = "121gyamy37vdb41cpr3h5kiifzz10wiw95537iw5l3mw33whfgaa";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
