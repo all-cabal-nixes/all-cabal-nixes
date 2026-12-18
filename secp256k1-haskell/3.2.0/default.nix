@@ -6,6 +6,8 @@ mkDerivation {
   pname = "secp256k1-haskell";
   version = "3.2.0";
   sha256 = "8e59291a237f5ccc0e5fbd62db819c6486c1667bc65aa9598bb74f2a10a3ebd1";
+  revision = "1";
+  editedCabalFile = "1i41v4ijbc9hv53gk8mf3py3gq70qza3bwadyz3sgjdqwg2w07xa";
   libraryHaskellDepends = [
     base bytestring deepseq entropy hashable QuickCheck
     string-conversions

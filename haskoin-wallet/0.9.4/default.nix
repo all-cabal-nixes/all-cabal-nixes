@@ -12,6 +12,8 @@ mkDerivation {
   pname = "haskoin-wallet";
   version = "0.9.4";
   sha256 = "c3d55bd407a0b7f08242eba0d09c53594591bc2f977794a34464aa4553cee11b";
+  revision = "1";
+  editedCabalFile = "1ya7bi6d4584kjl9w3n2vswy9c8gal32cwvqpb9qbs5qjb6zmk24";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

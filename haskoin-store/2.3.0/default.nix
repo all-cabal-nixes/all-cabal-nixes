@@ -14,6 +14,8 @@ mkDerivation {
   pname = "haskoin-store";
   version = "2.3.0";
   sha256 = "5d1ef2b3002244805d499fcfbe0db9dc8e7620f3cfa099f2db8b033aed4a1a97";
+  revision = "1";
+  editedCabalFile = "11999wy7dw292253md0damscxchkx77994vmpxhzrqhbz9spdlbc";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

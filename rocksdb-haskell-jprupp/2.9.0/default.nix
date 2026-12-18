@@ -5,6 +5,8 @@ mkDerivation {
   pname = "rocksdb-haskell-jprupp";
   version = "2.9.0";
   sha256 = "8b26e3f84c23e3ed52257ee0eb19072222cb7ad6616d058147b1d99018d8f84d";
+  revision = "1";
+  editedCabalFile = "07hk8dayy48c5sdz9ynjk5mzhb0pxi3pvz1qghfm7ds03nf6k6yg";
   libraryHaskellDepends = [ base bytestring data-default directory ];
   librarySystemDepends = [ rocksdb ];
   testHaskellDepends = [
