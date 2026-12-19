@@ -12,6 +12,8 @@ mkDerivation {
   pname = "tricorder";
   version = "1.1.1.0";
   sha256 = "dec85e453957fc5f10b7cfaa6d3cd435e94ed782e10fb4d644947c7bec45ae4c";
+  revision = "1";
+  editedCabalFile = "07jqsznqn5ciwqrvq6gc870mf9ckjx35alrd3373nrcv3b35vlvc";
   isLibrary = false;
   isExecutable = true;
   libraryHaskellDepends = [

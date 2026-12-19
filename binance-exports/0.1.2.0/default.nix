@@ -7,6 +7,8 @@ mkDerivation {
   pname = "binance-exports";
   version = "0.1.2.0";
   sha256 = "312ed2ce41cec5702c5f659acc92e7fbe2132f118941b7fc0f2fdcf02767e7be";
+  revision = "1";
+  editedCabalFile = "0mbgcbnx5zp9fln7fk316gb4xpjmqnmhqr94nf3vzcp2qrbrvqf9";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

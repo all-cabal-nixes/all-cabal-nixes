@@ -16,6 +16,8 @@ mkDerivation {
   pname = "futhark";
   version = "0.30.1";
   sha256 = "7c04e75265ae64558ecae7d07de7f03b1e14493a60f7638c1ed74dac9803bd08";
+  revision = "1";
+  editedCabalFile = "0bb7gh0ff7pq0gzi40bwzlrga9z68v7i8mpdcyqy87n16kbbdink";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

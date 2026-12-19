@@ -9,6 +9,8 @@ mkDerivation {
   pname = "warpy";
   version = "0.1.0";
   sha256 = "ef6d68b4baac6bd2ce8801b0912ace8d82faf891a289250d951542c1899abf1d";
+  revision = "1";
+  editedCabalFile = "11jqls5d08lcxskagpajwjn5vcbzc5bll1ilysqrc33wpqkpnx12";
   libraryHaskellDepends = [
     aeson base base16-bytestring base64-bytestring bytestring
     case-insensitive conduit containers crypton-connection

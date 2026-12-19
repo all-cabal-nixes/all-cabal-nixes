@@ -12,8 +12,8 @@ mkDerivation {
   pname = "haskoin-core";
   version = "4.0.0";
   sha256 = "db880cb2ba0efdd719da1abf9528996c7dbe19a71912782b6241d2795d769184";
-  revision = "1";
-  editedCabalFile = "0qdjg1rml61f45n3lwrzrwd1hhg2gc51b68rgm8kzfwki7kbrxcq";
+  revision = "2";
+  editedCabalFile = "0qzfi5spj0jy2g7msy8114hrphpb5jzrqjiskmfp81pdix4jl53m";
   libraryHaskellDepends = [
     aeson array base base64 binary bytes bytestring cereal conduit
     containers crypton data-default deepseq directory entropy filepath
