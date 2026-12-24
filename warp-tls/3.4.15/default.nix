@@ -5,8 +5,8 @@ mkDerivation {
   pname = "warp-tls";
   version = "3.4.15";
   sha256 = "55940139734dff4a8448c38f2f95b59d40ccfb80cc16577f2003a52d36431624";
-  revision = "2";
-  editedCabalFile = "005my2bmfdnb8rj4k3mn5pb2hlqqk7minmx4f04a7ynn0jqhf2g7";
+  revision = "3";
+  editedCabalFile = "1p8vi3l8h7l9qh83n19cgincva7k0j5cbldjwqx4qa4igiwn11ja";
   libraryHaskellDepends = [
     base bytestring network recv stm streaming-commons tls
     tls-session-manager wai warp
