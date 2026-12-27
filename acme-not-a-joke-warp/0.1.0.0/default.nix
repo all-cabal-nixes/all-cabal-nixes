@@ -7,8 +7,8 @@ mkDerivation {
   pname = "acme-not-a-joke-warp";
   version = "0.1.0.0";
   sha256 = "5f9a5fa48b9865f9b5153e07e2adff1ec78ca8cf7febc879e60258f830602e16";
-  revision = "2";
-  editedCabalFile = "1k9v7virhgijz8g3hcpka2dpr3ap089c56mhgqqhcd1rjy6dl9xl";
+  revision = "3";
+  editedCabalFile = "0zd0wllmvsj2yl15dm5p18yf36iasll3js6k60kgvn71hprxp3vq";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
