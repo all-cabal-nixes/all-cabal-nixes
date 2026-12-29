@@ -11,8 +11,8 @@ mkDerivation {
   pname = "snap-server";
   version = "1.1.2.1";
   sha256 = "a47457fd746db202711b6a6b34a8575daa291a01a99cd0900e639aadc06fca7e";
-  revision = "6";
-  editedCabalFile = "1h316bkladv72wpxa0xsp0l5djlvl2pjvjdjbx26ja4pk9isc3zg";
+  revision = "7";
+  editedCabalFile = "0vvx9q7v8hmh4a0gsx9rr7v1fbxpn6zsp5q2f0xs6zpcfd0g8is7";
   configureFlags = [ "-fopenssl" ];
   isLibrary = true;
   isExecutable = true;

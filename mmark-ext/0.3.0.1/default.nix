@@ -6,6 +6,8 @@ mkDerivation {
   pname = "mmark-ext";
   version = "0.3.0.1";
   sha256 = "3cb432478afbc88aad5d46264aa0ed142c2bc72cfaa8471870940f35e00e7795";
+  revision = "1";
+  editedCabalFile = "1nzqcv1gq3dladx1g35h1zszlh0qb1h9dh6zg1i9s5hxza42hh6q";
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [
     base bytestring containers directory filepath foldl

@@ -10,6 +10,8 @@ mkDerivation {
   pname = "nvim-hs";
   version = "2.3.2.6";
   sha256 = "edbe643834275b2f0fded76bd2c8d8ab3f3a7870cd868710a98ead6920878e68";
+  revision = "1";
+  editedCabalFile = "1yrs4bxqcrdy6nhgywhka5sl1ziz21qbz2hi86ic9hdqbqj22va8";
   libraryHaskellDepends = [
     base bytestring cereal cereal-conduit conduit containers
     data-default deepseq foreign-store hslogger megaparsec messagepack
