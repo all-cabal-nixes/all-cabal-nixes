@@ -11,6 +11,8 @@ mkDerivation {
   pname = "cuddle";
   version = "1.1.0.0";
   sha256 = "43f09928b51de1849e0dcfd9958d682deba490783bf62f647a5eebd2881061a5";
+  revision = "1";
+  editedCabalFile = "10ffbk5s3jjfgqw5f5rzyfrlk7i6alhj9c4179d60i72l7ydz7m9";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

@@ -10,6 +10,8 @@ mkDerivation {
   pname = "cuddle";
   version = "1.0.0.0";
   sha256 = "8d596ba4155531cc9af705c30d1b32c5dfb7e7bf066e3b9a5fa8d61c6ab1a813";
+  revision = "1";
+  editedCabalFile = "1n90g6227fpm7gr318zxljcyajsd11lslvhndj6d0imcz7vyv582";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
