@@ -8,6 +8,8 @@ mkDerivation {
   pname = "acid-state";
   version = "0.17.0";
   sha256 = "01fdf20fba07b16392a34d5aed63b44913c556728bf2aeaf1025a36d21b9858b";
+  revision = "1";
+  editedCabalFile = "1qd6cr0fi4mxsj5k69z4s4n59dgqqqy52xwrgsy3j3f6wly9b82x";
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [

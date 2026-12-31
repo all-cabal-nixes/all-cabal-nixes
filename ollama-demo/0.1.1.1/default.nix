@@ -7,6 +7,8 @@ mkDerivation {
   pname = "ollama-demo";
   version = "0.1.1.1";
   sha256 = "89287b7f3e6af76106584b055a47313f3cdae80373f9402ee80b08b2d8d5d5a6";
+  revision = "1";
+  editedCabalFile = "120yjfpjpcww62icwf98891j5qrpfkdy4562iyzfqvcm93hx3i6a";
   isLibrary = false;
   isExecutable = true;
   libraryHaskellDepends = [

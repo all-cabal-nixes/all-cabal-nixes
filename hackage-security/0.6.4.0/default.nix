@@ -9,6 +9,8 @@ mkDerivation {
   pname = "hackage-security";
   version = "0.6.4.0";
   sha256 = "05e182e1a0968138dede99e4e96ed3c47ca0056efab0118ce34288e1531293d1";
+  revision = "1";
+  editedCabalFile = "0g1mg8gv8x8n9wdxv000lw68p3lf6vp4236m6sq8if2qsd1lq3m0";
   libraryHaskellDepends = [
     base base16-bytestring base64-bytestring bytestring Cabal
     Cabal-syntax containers cryptohash-sha256 directory ed25519

@@ -6,6 +6,8 @@ mkDerivation {
   pname = "sec-edgar-demo";
   version = "0.1.1.0";
   sha256 = "8372eda3e7a8b4e0496b54d608091350f52e1034567c34e619acef5ffc0924fc";
+  revision = "3";
+  editedCabalFile = "0fwwi6a0ljhrlmxa1gr7w43zlqlcafdyn8h7qpw81liscz88bix6";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

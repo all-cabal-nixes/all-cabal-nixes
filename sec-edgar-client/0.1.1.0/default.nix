@@ -7,6 +7,8 @@ mkDerivation {
   pname = "sec-edgar-client";
   version = "0.1.1.0";
   sha256 = "dce89d44bb17d4bd31f5f363b5f3eff046761d6b36336fe773fe965abc1fc58c";
+  revision = "1";
+  editedCabalFile = "00n22i79664wxn05mspnp2mrw62hjxfkdyabsb74npdkym55h243";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;
