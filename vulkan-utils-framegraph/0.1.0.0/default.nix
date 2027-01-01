@@ -5,6 +5,8 @@ mkDerivation {
   pname = "vulkan-utils-framegraph";
   version = "0.1.0.0";
   sha256 = "c6ccef43affd0186a9de24e057e9cf4420604155c51d25a596c647f5b01acc4a";
+  revision = "1";
+  editedCabalFile = "1rf4yqwi7l01p5si2xrxw4dcnx5dgjc9mhw0ddpcsbr3mdw434xd";
   libraryHaskellDepends = [
     base containers fragr resourcet text transformers vector vulkan
     vulkan-utils
